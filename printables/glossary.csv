@@ -1,0 +1,61 @@
+﻿冊,中文,英文,說明
+1,庫,Vault,Obsidian 的筆記資料夾
+1,筆記,Note,一則 .md 檔案
+1,標記語言,Markdown,純文字格式語法
+1,雙向連結,Bidirectional Link,"[[ ]] 語法,可雙向追蹤"
+1,反向連結,Backlink,連結到當前筆記的其他筆記
+1,未連結提及,Unlinked Mention,提到但未連結的文字
+1,知識圖譜,Graph View,筆記連結的視覺化網絡
+1,孤島,Island,無任何連結的孤立筆記
+1,樞紐,Hub,被大量連結的核心筆記
+1,聚落,Cluster,密集相連的筆記集團
+1,核心外掛,Core Plugin,Obsidian 內建外掛
+1,社群外掛,Community Plugin,社群開發的外掛
+1,每日筆記,Daily Note,以日期命名的日誌筆記
+1,標籤,Tag,# 開頭的屬性標記
+1,模板,Template,新筆記自動套用的骨架
+1,命令面板,Command Palette,Ctrl/Cmd+P 萬能指令搜尋
+1,最小可行筆記,MVP Note,5 分鐘內可完成的記錄
+1,3-2-1 原則,3-2-1 Backup Rule,3 份備份、2 種媒體、1 份異地
+1,第二個大腦,Second Brain,Tiago Forte 提出的知識系統概念
+1,卡片盒筆記法,Zettelkasten,原子筆記 + 連結的知識方法論
+2,架構宣言,Architecture Manifesto,記錄系統設計決策的筆記
+2,四區架構,Four-Zone Architecture,捕捉/常青/專案/封存
+2,原子筆記,Atomic Note,一則一個想法的筆記
+2,捕捉筆記,Fleeting Note,快速、臨時的想法記錄
+2,文獻筆記,Literature Note,對他人內容的摘錄紀錄
+2,永久筆記,Permanent Note,自己的、完整的長期想法
+2,樞紐筆記,Hub Note,收編主題的入口筆記
+2,地圖筆記,MOC (Map of Content),大型領域的導覽頁
+2,任務層級,Task Hierarchy,日/週/專案三層任務結構
+2,專案首頁,Project Home,專案的入口與總覽筆記
+2,決策日誌,Decision Log,紀錄決策與理由的筆記
+2,結案回顧,Post-Mortem,專案結束後的學習筆記
+2,捕捉管線,Capture Pipeline,入口 → 暫存 → 出口
+2,Inbox Zero,Inbox Zero,每週清空捕捉區的紀律
+2,圖譜體檢,Graph Health Check,量化檢查知識網品質
+2,連結上下文,Link Context,說明連結理由的文字
+2,屬性,Frontmatter / Properties,筆記開頭的 YAML 結構化欄位
+2,儀表板,Dashboard,用查詢自動彙整的總覽頁
+2,QuickAdd,QuickAdd,選單式建立筆記的外掛
+2,PDCA,PDCA Cycle,規劃/執行/檢查/改善的迭代循環
+3,PARA,PARA,"Projects/Areas/Resources/Archive,依「行動責任」組織資訊"
+3,子彈筆記,Bullet Journal,"用符號(• 任務、○ 事件、- 筆記)快速記錄,定期遷移"
+3,BASB,Building a Second Brain,CODE 流程:捕捉/整理/萃取/產出
+3,方法論光譜,Methodology Spectrum,任務導向(PARA/子彈)→ 知識導向(卡片盒)的連續帶
+3,混搭三原則,Mashup Principles,一層一套規則、同一批筆記一套規則、方法論是起點不是終點
+3,課程 MOC,Course MOC,單一課程的總覽筆記
+3,概念筆記(研究版),Concept Note (Research),"跨文獻的概念總覽,含文獻地圖"
+3,組裝寫作,Assembled Writing,"用卡片盒素材組裝文章,而非從白紙開始"
+3,靈感市集,Inspiration Market,"每週把捕捉筆記列出來,決定保留/合併/刪除"
+3,內容地圖,Content Map,年度主題支柱與發文節奏的規劃
+3,會議 MOC,Meeting MOC,會議系列的總覽:決議彙整、下次議題
+3,人脈筆記,Contact Note,"聯絡人筆記,含互動紀錄與記憶掛鉤"
+3,技術 MOC,Technical MOC,技術知識的地圖
+3,除錯日誌,Debug Log,"症狀 → 根因 → 解法 → 教訓,個人踩坑資料庫"
+3,語意搜尋,Semantic Search,依「意義」而非「關鍵字」搜尋
+3,Smart Connections,Smart Connections,Obsidian 語意搜尋外掛
+3,AGENTS.md,AGENTS.md,告訴 AI 筆記庫規則與邊界的檔案
+3,三種協作模式,AI Collaboration Modes,問答/整理/產出
+3,孤島筆記,Island Note,無入鏈、無出鏈的筆記
+3,工具期/系統期/內化期,Tool/System/Internalization,系統演化的三階段
